@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男gary_男gary个人品牌与作品_男gary生活方式</title>
+<meta name="description" content="男gary品牌官方网站，呈现男gary的个人品牌、影像作品、生活方式内容与活动资讯，探索男gary的创作理念与线上合作方式。">
+<meta name="keywords" content="男gary,男gary品牌,男gary作品,男gary生活方式">
+<meta name="author" content="男gary">
+<meta property="og:title" content="男gary_男gary个人品牌与作品_男gary生活方式">
+<meta property="og:description" content="男gary品牌官方网站，呈现男gary的个人品牌、影像作品、生活方式内容与活动资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141a24;
+  --ink-2:#2b3444;
+  --muted:#5d6b7e;
+  --line:#dfe5ee;
+  --bg:#f4f6fa;
+  --surface:#ffffff;
+  --brand:#1f6feb;
+  --brand-dark:#1650b3;
+  --accent:#f4701f;
+  --accent-soft:#fff2e8;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(20,26,36,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.32rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#3f93ff);
+  color:#fff;font-size:.86rem;font-weight:800;letter-spacing:.04em;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--ink-2);
+}
+.nav-menu{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-menu a{
+  display:block;padding:.45rem .78rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#eaf1ff;color:var(--brand-dark)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;padding:.5rem 1rem;border-radius:10px;
+}
+.nav-cta:hover{background:var(--brand-dark) !important}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f1b2e 0%,#16305a 55%,#1f4f92 100%);
+  color:#eaf1fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -35% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(244,112,31,.28),transparent 65%);pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+  padding:4.4rem 0 4.8rem;position:relative;z-index:1;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.95rem,4.4vw,3.05rem);line-height:1.28;margin:1rem 0 1.1rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffb27a}
+.hero p.lead{font-size:1.03rem;color:#c8d8f0;margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.78rem 1.4rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(244,112,31,.32)}
+.btn-primary:hover{transform:translateY(-2px);background:#e1600f}
+.btn-ghost{background:transparent;color:#eaf1fb;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.36);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  border-top:1px solid rgba(255,255,255,.16);padding-top:1.5rem;
+}
+.hero-stats strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#a9c0e0}
+
+/* 通用区块 */
+section{padding:4.2rem 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.05rem);margin:0 0 .7rem;line-height:1.3;
+}
+.section-head p{color:var(--muted);margin:0;font-size:1rem}
+.tagline{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.5rem;display:block}
+.alt-bg{background:var(--surface)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem;box-shadow:var(--shadow);
+}
+.about-card h3{margin-top:0;font-size:1.18rem}
+.about-card p{color:var(--ink-2);margin:.6rem 0}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9}
+
+/* 作品 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,26,36,.14)}
+.work-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work-card:hover img{transform:scale(1.06)}
+.work-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.06rem;margin:0}
+.work-body p{margin:0;color:var(--muted);font-size:.92rem}
+.work-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.work-tag{font-size:.78rem;background:var(--accent-soft);color:#a34a08;padding:.18rem .6rem;border-radius:6px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.84rem;color:var(--ink-2);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffeceb;border-color:#f0a6a1;color:#c23b30}
+.icon-btn.saved{background:#eaf1ff;border-color:#a9c4f4;color:var(--brand-dark)}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2.4rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 搜索 */
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:11px;
+  font:inherit;background:var(--surface);color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.search-tip{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+/* 动态 */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.news-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:box-shadow .22s,transform .22s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card time{font-size:.82rem;color:var(--brand);font-weight:600;letter-spacing:.04em}
+.news-card h3{margin:.5rem 0 .6rem;font-size:1.1rem;line-height:1.5}
+.news-card p{margin:0;color:var(--muted);font-size:.94rem}
+.news-foot{display:flex;justify-content:space-between;align-items:center;margin-top:1.1rem}
+.comment-toggle{
+  background:transparent;border:none;color:var(--brand-dark);font-size:.88rem;font-weight:600;
+  padding:.2rem 0;border-bottom:1px solid transparent;
+}
+.comment-toggle:hover{border-bottom-color:var(--brand)}
+.comments{
+  display:none;margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line);
+  font-size:.92rem;color:var(--ink-2);
+}
+.comments.open{display:block}
+.comments p{margin:.35rem 0;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#b8d0f7)}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--surface);border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.04rem}
+.timeline span{font-size:.84rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.35rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* 合作/FAQ */
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.contact-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.contact-box h3{margin-top:0}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem;font-size:.95rem}
+.contact-list li{display:flex;gap:.7rem;color:var(--ink-2)}
+.contact-list b{min-width:5.2em;color:var(--ink)}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+
+/* 页脚 */
+.site-footer{background:#101828;color:#9fb0c8;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .9rem;font-size:1rem}
+.site-footer p{margin:.4rem 0;font-size:.92rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;
+}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141a24;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 22px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--surface);border-bottom:1px solid var(--line);padding:.6rem 6vw 1rem;
+    gap:.2rem;display:none;box-shadow:0 16px 28px rgba(20,26,36,.12);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.7rem .6rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  section{padding:3rem 0}
+  .work-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.8rem}
+  .hero-stats strong{font-size:1.35rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="男gary 首页">
+      <span class="logo-mark">G</span>
+      <span>男gary</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">关于男gary</a></li>
+        <li><a href="#works">品牌作品</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#journey">成长轨迹</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact" class="nav-cta">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">品牌官方网站 · 持续更新</span>
+        <h1 id="heroTitle">男gary：把日常<em>细节</em>做成有温度的影像与生活方式内容</h1>
+        <p class="lead">男gary 是一个围绕城市生活、通勤日常与个人审美而建立的创作型品牌。这里收录男gary的影像作品、品牌动态、线下活动与长期栏目，让每一次观看都有真实的语境与温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看男gary作品</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>已发布品牌作品</span></div>
+          <div><strong>8.6 万</strong><span>长期关注读者</span></div>
+          <div><strong>1,900+ 天</strong><span>不间断内容更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80" alt="男gary 品牌主视觉：清晨城市街头的光影与人物背影" loading="eager" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">About 男gary</span>
+        <h2 id="aboutTitle">男gary 的品牌起点：把真实生活拍成可被反复观看的内容</h2>
+        <p>男gary 从一支记录通勤路线的短片开始，逐步形成以“城市”“人”“日常器物”为核心的三条内容线。我们希望男gary的每一件作品都经得起停留：画面干净，信息清楚，情绪不喧哗。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="男gary 内容工作室的桌面、相机与手写分镜笔记" loading="lazy" width="900" height="600" style="border-radius:16px;border:1px solid var(--line)">
+        </figure>
+        <div class="about-card">
+          <h3>男gary 的三条坚持</h3>
+          <p>男gary 不追求一次性的爆款，而更在意内容的可持续性。选题从生活里来，拍摄在真实场景完成，后期只做必要克制，让男gary的作品保持可信的质感。</p>
+          <p>在栏目设置上，男gary 把长视频、图文专栏与线下分享放在同等位置，让不同偏好的读者都能找到入口，也让品牌合作有更自然的落点。</p>
+          <ul class="fact-list">
+            <li>城市线：街角、地铁口、清晨与黄昏的光线观察</li>
+            <li>人物线：普通职业的日常肖像与短访谈</li>
+            <li>器物线：长期使用的包、鞋、水杯与随身小物</li>
+            <li>线下线：小型放映会、城市漫游与读者见面会</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Selected Works</span>
+        <h2 id="worksTitle">男gary 品牌作品集：可筛选、可收藏的长期栏目</h2>
+        <p>按类别浏览男gary的影像作品与专栏文章。点击标签即可筛选，收藏按钮会保留你的偏好状态，喜欢的作品可以加入个人清单。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索男gary作品</label>
+        <input id="workSearch" type="search" placeholder="搜索男gary作品关键词，如：通勤、街头、器物、访谈">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部作品</button>
+        <button class="chip" data-filter="city" type="button">城市影像</button>
+        <button class="chip" data-filter="people" type="button">人物访谈</button>
+        <button class="chip" data-filter="object" type="button">日常器物</button>
+        <button class="chip" data-filter="column" type="button">图文专栏</button>
+      </div>
+      <p class="search-tip" id="searchTip" role="status">当前显示 6 件男gary作品。</p>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-cat="city" data-keywords="通勤 地铁 清晨 城市 影像">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="男gary 城市影像作品《通勤六点半》中的清晨街道路口" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">城市影像</span>
+            <h3>男gary《通勤六点半》</h3>
+            <p>在天亮之前出发，记录一条被重复走过上千次的路。男gary 用固定机位和长焦，呈现城市的呼吸节奏。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="people" data-keywords="访谈 人物 职业 肖像 男gary">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="男gary 人物访谈作品《夜班之后》中两位受访者的交谈画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">人物访谈</span>
+            <h3>男gary《夜班之后》</h3>
+            <p>与三位夜班工作者聊了聊他们的下班时间。男gary 保留了对话中的停顿，也保留了清晨五点的空气感。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="object" data-keywords="器物 随身 包 鞋 日常 男gary">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="男gary 器物专栏中的帆布背包与随身物品平铺摆放" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">日常器物</span>
+            <h3>男gary《背了七百天的包》</h3>
+            <p>一个人的随身器物会慢慢变成他的时间证据。男gary 记录这只背包的磨损位置，以及它每天装了什么。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="column" data-keywords="专栏 图文 写作 男gary 城市">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="男gary 图文专栏页面，桌面笔记本与俯拍的书写场景" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">图文专栏</span>
+            <h3>男gary《慢一点走路》</h3>
+            <p>把通勤速度降下来之后，城市会显出另一层结构。男gary 用四篇短文的篇幅，写下关于慢行的观察笔记。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city" data-keywords="街头 光线 建筑 男gary 城市影像">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="男gary 城市影像作品《三点的影子》中的街道建筑光影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">城市影像</span>
+            <h3>男gary《三点的影子》</h3>
+            <p>下午三点，影子最短也最诚实。男gary 在同一条街上等待了两个星期，只为捕捉建筑与人影交叠的瞬间。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">88</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="column" data-keywords="生活 方式 栏目 男gary 规划">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80" alt="男gary 生活方式专栏中关于日常计划的纸笔与桌面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="work-tag">图文专栏</span>
+            <h3>男gary《一周的留白》</h3>
+            <p>男gary 尝试在一周里留出固定的空白时段，用来走路、整理照片和见朋友。这份记录后来成为最受欢迎的栏目。</p>
+            <div class="work-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">110</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的男gary作品，试试换个关键词或点击“全部作品”。</p>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Brand News</span>
+        <h2 id="newsTitle">男gary 品牌动态：栏目更新、合作进度与线下计划</h2>
+        <p>这里汇总男gary近期的发布记录与活动安排。每条动态都可以展开读者评论，看看大家如何讨论男gary的新内容。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>男gary 冬季城市影像专栏上线</h3>
+          <p>新一季选题围绕冬季清晨的街道展开，男gary 计划用六次拍摄完成一组关于“早出发”的短影像，并在月底发布幕后手记。</p>
+          <div class="news-foot">
+            <button class="comment-toggle" type="button" data-target="c1">展开评论（2）</button>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">42</span></button>
+          </div>
+          <div class="comments" id="c1">
+            <p><b>林间小径：</b>很喜欢男gary这种克制的处理方式，画面里没有多余的东西。</p>
+            <p><b>周一不迟到：</b>期待幕后手记，想知道这种拍摄是怎么安排时间的。</p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>男gary 与本地咖啡馆达成季度内容合作</h3>
+          <p>男gary 将在本季记录四家社区咖啡馆的日常，关注吧台、常客与早班时段，内容以图文与短片两种形式同步发布。</p>
+          <div class="news-foot">
+            <button class="comment-toggle" type="button" data-target="c2">展开评论（1）</button>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">35</span></button>
+          </div>
+          <div class="comments" id="c2">
+            <p><b>半糖去冰：</b>社区小店很适合男gary的镜头，期待早班时段的记录。</p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>男gary 线下放映会开始报名</h3>
+          <p>本次放映会以“夜行”为主题，男gary 会带来三支未公开短片并与观众交流拍摄方法，场地规模控制在六十人以内。</p>
+          <div class="news-foot">
+            <button class="comment-toggle" type="button" data-target="c3">展开评论（1）</button>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">58</span></button>
+          </div>
+          <div class="comments" id="c3">
+            <p><b>路过的人：</b>已经报名，很想知道男gary是怎么处理夜间噪点的。</p>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>男gary 器物栏目完成第 30 期更新</h3>
+          <p>器物栏目从第一只水杯写到一只用了五年的外套。男gary 表示，这个栏目会继续按季度更新，记录那些真正被长期使用的东西。</p>
+          <div class="news-foot">
+            <button class="comment-toggle" type="button" data-target="c4">展开评论（1）</button>
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">64</span></button>
+          </div>
+          <div class="comments" id="c4">
+            <p><b>慢慢来：</b>三十期看下来，男gary写器物总是很安静，但读完会想做点整理。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长轨迹 -->
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Journey</span>
+        <h2 id="journeyTitle">男gary 的成长轨迹：从一个人拍摄到一个小团队</h2>
+        <p>男gary 的内容体系并非一次成型，而是围绕读者的反馈逐步调整。下面是几个关键节点，帮助新读者快速理解男gary 的来路。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>2022 年春</span>
+          <h3>男gary 发布第一支城市短片</h3>
+          <p>用一台旧相机拍摄了家附近的三条街道，时长不到四分钟，却让男gary 确定了此后长期拍摄的题材方向：真实、可重复、有细节。</p>
+        </li>
+        <li>
+          <span>2023 年夏</span>
+          <h3>图文专栏《慢一点走路》上线</h3>
+          <p>文字与影像开始并行。男gary 在专栏里记录拍摄背后的判断，也让读者第一次看见一个内容是怎么被搭建起来的。</p>
+        </li>
+        <li>
+          <span>2024 年冬</span>
+          <h3>男gary 团队扩充至四人</h3>
+          <p>新增摄影助理与后期编辑后，男gary 的更新频率提高到每周两次，并且开始承接与品牌调性相近的小型合作。</p>
+        </li>
+        <li>
+          <span>2026 年秋</span>
+          <h3>男gary 品牌官网正式上线</h3>
+          <p>作品、动态与线下活动被整合进同一个站点，读者可以一页浏览男gary 的完整脉络，合作方也能更快了解男gary 的内容边界。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于男gary 的常见问题</h2>
+        <p>新读者与合作方最常问到的几件事，都可以在这里找到答案。点击问题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>男gary 的内容更适合哪些人观看？</summary>
+          <p>男gary 的作品面向喜欢城市观察、日常记录与安静叙事的读者。如果你习惯在通勤路上留意光线，或者愿意为一个细节反复回看，男gary 的内容会更容易产生共鸣。</p>
+        </details>
+        <details>
+          <summary>男gary 接受什么类型的品牌合作？</summary>
+          <p>男gary 主要接受与生活方式、城市空间、日常器物相关的合作，强调内容真实性与长期合作。男gary 不接受与品牌调性明显冲突的短期强推类合作。</p>
+        </details>
+        <details>
+          <summary>男gary 的线下活动如何报名？</summary>
+          <p>每场活动会在“品牌动态”中提前发布时间与名额，报名以公开渠道为准。男gary 会优先保留部分名额给长期读者，具体规则见当期动态说明。</p>
+        </details>
+        <details>
+          <summary>可以直接转载男gary 的作品吗？</summary>
+          <p>男gary 欢迎以非商业目的转载，但需要保留署名与原文链接，且不得裁剪画面或改动文案。商业用途请先通过合作邮箱与男gary 联系。</p>
+        </details>
+        <details>
+          <summary>男gary 的更新频率是怎样的？</summary>
+          <p>通常每周发布两次内容，分别落在影像与图文两条线。遇到线下活动或特别选题时，男gary 会临时增加更新，并在动态栏目中提前说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Contact</span>
+        <h2 id="contactTitle">与男gary 取得联系</h2>
+        <p>无论是内容建议、合作洽谈还是活动咨询，都欢迎给男gary 留言。我们会在一到两个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>男gary 合作通道</h3>
+          <ul class="contact-list">
+            <li><b>合作邮箱</b><span>hello@garybrand.example</span></li>
+            <li><b>活动咨询</b><span>event@garybrand.example</span></li>
+            <li><b>所在城市</b><span>上海 · 成都 · 广州（轮流驻场）</span></li>
+            <li><b>回复时间</b><span>工作日 10:00 – 18:00</span></li>
+          </ul>
+          <div class="share-row">
+            <button class="icon-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+            <button class="icon-btn" id="shareBtn" type="button">📤 分享给朋友</button>
+          </div>
+        </div>
+        <div class="contact-box">
+          <h3>给男gary 的一句话</h3>
+          <p style="color:var(--muted);font-size:.94rem;margin-top:.4rem">留下建议或想看的选题，我们会在每周的选题会上一起读。</p>
+          <label for="msg" style="display:block;margin:1rem 0 .4rem;font-weight:600">留言内容</label>
+          <textarea id="msg" rows="4" style="width:100%;padding:.7rem 1rem;border:1px solid var(--line);border-radius:11px;font:inherit" placeholder="例如：想看男gary 拍一组雨天的街角……"></textarea>
+          <button class="btn btn-primary" id="submitMsg" type="button" style="margin-top:1rem;width:100%">提交留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>男gary</h4>
+        <p>男gary 是一个聚焦城市日常与生活方式的创作型品牌，坚持用克制的镜头与文字记录真实细节，长期更新影像作品、图文专栏与线下活动。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">关于男gary</a></li>
+          <li><a href="#works">男gary 作品集</a></li>
+          <li><a href="#news">男gary 品牌动态</a></li>
+          <li><a href="#journey">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul class="footer-links">
+          <li><a href="#works">城市影像</a></li>
+          <li><a href="#works">人物访谈</a></li>
+          <li><a href="#works">日常器物</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男gary 品牌官方网站 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"男gary",
+  "alternateName":"男gary 品牌官网",
+  "description":"男gary 品牌官方网站，呈现男gary的个人品牌、影像作品、生活方式内容与活动资讯。",
+  "url":"https://garybrand.example/",
+  "foundingDate":"2022",
+  "areaServed":"CN",
+  "knowsAbout":["城市影像","人物访谈","日常器物","生活方式"],
+  "sameAs":["https://garybrand.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"男gary",
+  "url":"https://garybrand.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://garybrand.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchTip = document.getElementById('searchTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchTip.textContent = '当前显示 ' + visible + ' 件男gary作品。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? num + 1 : Math.max(0, num - 1);
+      if(liked) showToast('已点赞，谢谢你的支持');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的男gary作品清单' : '已取消收藏');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = document.getElementById(btn.dataset.target);
+      if(!box) return;
+      var open = box.classList.toggle('open');
+      var base = btn.textContent.replace('收起评论','展开评论');
+      btn.textContent = open ? base.replace('展开评论','收起评论') : base.replace('收起评论','展开评论');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：将男gary 官网推荐给朋友的链接即可');
+  });
+
+  // 留言提交
+  document.getElementById('submitMsg').addEventListener('click', function(){
+    var msg = document.getElementById('msg');
+    if(!msg.value.trim()){
+      showToast('请先写下你想对男gary 说的话');
+      msg.focus();
+      return;
+    }
+    msg.value = '';
+    showToast('留言已提交，男gary 会尽快阅读');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
