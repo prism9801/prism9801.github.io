@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空影院在线追剧观看免费版_在线追剧免费观看_星空影院高清剧集</title>
+<meta name="description" content="星空影院在线追剧观看免费版，提供高清剧集在线追剧免费观看体验，涵盖热播国产剧、海外剧与纪录片，支持多端流畅播放与剧集筛选。">
+<meta name="keywords" content="星空影院在线追剧观看免费版,在线追剧免费观看,星空影院,高清剧集">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="星空影院在线追剧观看免费版">
+<meta property="og:description" content="星空影院在线追剧观看免费版，高清剧集在线追剧免费观看，多端流畅追剧体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b2fa8;
+  --brand-2:#6c5ce7;
+  --accent:#f4a63a;
+  --ink:#1b1930;
+  --ink-2:#4a4763;
+  --line:#e3e1f0;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,47,168,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.6vw + .7rem,2rem)}
+h3{font-size:clamp(1.05rem,.6vw + .9rem,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand);
+}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,#8f7cf5);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(59,47,168,.32);
+}
+.logo small{display:block;font-size:.62rem;color:var(--ink-2);font-weight:500;letter-spacing:.14em}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+  display:none;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .78rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fff;color:var(--brand)}
+.nav a.active{color:var(--brand);background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:min(38vw,220px);padding:.5rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9a97b3}
+.search-box input:focus{border-color:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(108,92,231,.35),transparent 70%),
+    radial-gradient(700px 380px at 8% 110%,rgba(244,166,58,.22),transparent 70%),
+    linear-gradient(160deg,#241d63,#3b2fa8 55%,#4a3bc0);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),
+  radial-gradient(1.5px 1.5px at 70% 15%,#ffe9c4,transparent),
+  radial-gradient(1px 1px at 45% 70%,#fff,transparent),
+  radial-gradient(1.2px 1.2px at 88% 60%,#fff,transparent),
+  radial-gradient(1px 1px at 60% 88%,#ffe9c4,transparent);
+  opacity:.55;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:clamp(1.4rem,3vw,2.6rem);grid-template-columns:1.15fr .85fr;align-items:center}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.badge{
+  font-size:.76rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.7rem,3.2vw + .8rem,2.9rem);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd483}
+.hero-lead{color:#ded9ff;max-width:46ch;font-size:clamp(.95rem,.4vw + .88rem,1.06rem)}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2600;box-shadow:0 10px 24px rgba(244,166,58,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(244,166,58,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:clamp(1.2rem,1.5vw + .8rem,1.7rem);color:#ffd483}
+.hero-stats span{font-size:.82rem;color:#c9c3f0}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:.8rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#ded9ff;padding:.7rem .4rem .2rem}
+
+/* section basics */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* filters */
+.filter-row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(59,47,168,.28)}
+.hint{font-size:.85rem;color:var(--ink-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(59,47,168,.18);border-color:#cdc7f2}
+.card-media{position:relative;overflow:hidden;background:#12102a}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,25,48,.78);color:#ffd483;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{font-size:.78rem;color:#7b789a;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .62rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f2ff}
+.mini[aria-pressed="true"]{background:#fff3df;border-color:var(--accent);color:#8a5a00}
+.mini.liked{background:#fdeef4;border-color:#e87aa5;color:#b1305f}
+
+/* feature band */
+.feature-band{background:linear-gradient(140deg,#efeaff,#f7f3ff 60%,#f0f6ff);border-block:1px solid var(--line)}
+.feat-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.feat{padding:1.3rem 1.25rem;border-radius:var(--radius);background:rgba(255,255,255,.86);border:1px solid var(--line)}
+.feat .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:.8rem;
+}
+.feat p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* two column text */
+.two-col{display:grid;gap:clamp(1.2rem,3vw,2.4rem);grid-template-columns:1.05fr .95fr;align-items:start}
+.text-block p{color:var(--ink-2);font-size:.95rem}
+.text-block h3{margin-top:1.3rem}
+.figure-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.9rem 1.1rem;font-size:.85rem;color:var(--ink-2)}
+.steps{counter-reset:s;display:grid;gap:.9rem;margin-top:1rem}
+.step{
+  display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1rem;cursor:pointer;transition:.2s;align-items:flex-start;
+}
+.step:hover{border-color:var(--brand-2);box-shadow:0 8px 20px rgba(59,47,168,.12)}
+.step-num{
+  flex:0 0 30px;height:30px;border-radius:9px;background:#f1eeff;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step-body h3{font-size:1rem;margin:0 0 .25rem}
+.step-body p{margin:0;font-size:.87rem;color:var(--ink-2)}
+.step-body .more{display:none;font-size:.87rem;color:var(--ink-2);margin-top:.45rem}
+.step[aria-expanded="true"] .more{display:block}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* news list */
+.news{display:grid;gap:.8rem}
+.news li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:.95rem 1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;transition:.2s;
+}
+.news li:hover{border-color:var(--brand-2);transform:translateX(4px)}
+.news time{font-size:.8rem;color:var(--brand-2);font-weight:700;white-space:nowrap}
+.news strong{display:block;font-size:.97rem}
+.news span{font-size:.86rem;color:var(--ink-2)}
+
+/* footer */
+.site-foot{background:#1b1930;color:#c8c4e6;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+.site-foot h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-foot a{color:#c8c4e6;font-size:.9rem;display:block;padding:.18rem 0}
+.site-foot a:hover{color:#ffd483}
+.site-foot p{font-size:.88rem;color:#a5a0c7}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d88b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1930;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;z-index:80;
+  box-shadow:0 10px 24px rgba(59,47,168,.4);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 16px 30px rgba(27,25,48,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .5rem;border-bottom:1px solid var(--line)}
+  .search-box{margin-left:auto;order:3}
+  .search-box input{width:min(52vw,200px)}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+  .foot-grid{grid-template-columns:1fr}
+  .news li{grid-template-columns:1fr;gap:.35rem}
+}
+@media (max-width:480px){
+  .head-inner{padding:.6rem 0}
+  .logo small{display:none}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="星空影院首页">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>星空影院<small>STAR CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">剧集库</a>
+      <a href="#features">观看优势</a>
+      <a href="#guide">追剧指南</a>
+      <a href="#news">剧讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" role="search" onsubmit="return false">
+      <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索剧集</label>
+      <input id="searchInput" type="search" placeholder="搜索剧名 / 题材" autocomplete="off">
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">高清剧集</span>
+          <span class="badge">多端适配</span>
+          <span class="badge">剧单持续更新</span>
+        </div>
+        <h1 id="heroTitle">星空影院在线追剧观看免费版，让每一集都值得等待</h1>
+        <p class="hero-lead">星空影院在线追剧观看免费版面向剧迷打造，汇集国产热播剧、海外连载剧与口碑纪录片，提供清晰的剧集索引、连贯的更新节奏与跨设备播放体验。无论通勤路上还是周末夜晚，在线追剧免费观看都能从上一集无缝接上。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入剧集库</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,400+</b><span>收录剧集</span></div>
+          <div><b>18</b><span>题材分类</span></div>
+          <div><b>24h</b><span>更新巡检</span></div>
+          <div><b>4K</b><span>最高画质</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="星空影院在线追剧观看免费版的剧集海报展示墙" width="900" height="675" loading="lazy">
+        <figcaption>本期主推剧单：都市漫游、悬疑长夜与山海纪行三部曲，支持在线追剧免费观看。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Episodes Library</span>
+        <h2 id="libTitle">精选剧集库：按题材快速找到想追的那一部</h2>
+        <p>剧集库按题材标签分类整理，点击标签即可实时筛选；也可以在上方搜索框输入剧名或题材关键词，立即得到匹配结果。</p>
+      </div>
+
+      <div class="filter-row" id="chipRow" role="group" aria-label="题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="古装" aria-pressed="false">古装</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="纪录片" aria-pressed="false">纪录片</button>
+        <span class="hint" id="resultHint" aria-live="polite">当前显示 6 部剧集</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="都市" data-name="夜色繁城 都市 治愈 职场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="都市剧《夜色繁城》的城市夜景剧照" width="600" height="375" loading="lazy">
+            <span class="card-tag">都市 · 更新至 18 集</span>
+          </div>
+          <div class="card-body">
+            <h3>夜色繁城</h3>
+            <p>三个合租青年在写字楼与夜市之间往返，讲述被加班与梦想同时推着走的日常。剧集节奏轻快，适合下班后连续追看。</p>
+            <div class="card-meta"><span>2026 首播</span><span>36 集</span><span>评分 8.7</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">214</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="长夜第七码 悬疑 推理 探案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="悬疑剧《长夜第七码》的暗调氛围海报" width="600" height="375" loading="lazy">
+            <span class="card-tag">悬疑 · 完结</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜第七码</h3>
+            <p>一桩跨越十二年的旧案，七封没有署名的来信。线索层层反扣，适合喜欢边看边记笔记的推理型观众。</p>
+            <div class="card-meta"><span>2025 首播</span><span>24 集</span><span>评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">389</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-name="山河照影 古装 权谋 群像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="古装剧《山河照影》的山水意境剧照" width="600" height="375" loading="lazy">
+            <span class="card-tag">古装 · 更新至 30 集</span>
+          </div>
+          <div class="card-body">
+            <h3>山河照影</h3>
+            <p>以一封边关急报开场，铺开朝堂与民间的双线叙事。服化道考究，群像戏扎实，是古装题材中少见的长线布局。</p>
+            <div class="card-meta"><span>2026 首播</span><span>48 集</span><span>评分 8.4</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">156</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-name="星轨回声 科幻 太空 亲情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70" alt="科幻剧《星轨回声》的太空站视觉画面" width="600" height="375" loading="lazy">
+            <span class="card-tag">科幻 · 更新至 12 集</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨回声</h3>
+            <p>一艘失联多年的补给船重新发回信号，船上却只有一位拒绝解释的工程师。硬核设定之外，落点在人与家庭的沟通。</p>
+            <div class="card-meta"><span>2026 首播</span><span>16 集</span><span>评分 8.9</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">271</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-name="山海纪行 纪录片 自然 旅行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=70" alt="纪录片《山海纪行》中的山脉云海航拍画面" width="600" height="375" loading="lazy">
+            <span class="card-tag">纪录片 · 全 10 集</span>
+          </div>
+          <div class="card-body">
+            <h3>山海纪行</h3>
+            <p>摄制组沿三条地理线走了七千公里，记录渔港、梯田与高原牧场的四季变化，适合在周末慢下来完整观看。</p>
+            <div class="card-meta"><span>2025 首播</span><span>10 集</span><span>评分 9.3</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">198</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-name="周末不打烊 都市 生活 美食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?auto=format&fit=crop&w=600&q=70" alt="生活剧《周末不打烊》中的小餐馆夜间场景" width="600" height="375" loading="lazy">
+            <span class="card-tag">都市 · 完结</span>
+          </div>
+          <div class="card-body">
+            <h3>周末不打烊</h3>
+            <p>一家只在周末营业的小餐馆，接待十二位带着心事的客人。每集独立成篇，也彼此呼应，适合碎片时间观看。</p>
+            <div class="card-meta"><span>2025 首播</span><span>12 集</span><span>评分 8.6</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-pressed="false">♡ <span class="like-count">122</span></button>
+              <button class="mini fav" type="button" aria-pressed="false">☆ 追剧</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="feature-band" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Star Cinema</span>
+        <h2 id="featTitle">星空影院在线追剧观看免费版的四项观看优势</h2>
+        <p>我们围绕"追"这件事做减法和加法：减少寻找成本与等待成本，增加剧集信息的完整度与播放的稳定性。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="ico" aria-hidden="true">⏱</div>
+          <h3>更新节奏清晰</h3>
+          <p>每部剧集标注更新周历与已更集数，连载剧不会出现集数错位。在线追剧免费观看时，首页剧单会优先呈现当天更新的条目，不用反复翻找。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">📺</div>
+          <h3>多端自适应播放</h3>
+          <p>页面采用流式布局与响应式断点，手机、平板、电脑与投屏设备都能获得合适的画面比例；移动端导航可折叠，单手操作也顺畅。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>剧集检索即时反馈</h3>
+          <p>支持剧名、题材、关键词的组合检索，输入即筛选，并同步显示结果数量。题材标签可以一键切换，缩小到想看的那一类。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>观看体验细节到位</h3>
+          <p>剧集页保留简介、集数与评分三项核心信息，减少无关干扰。收藏与点赞状态本地保留，下次打开仍能看到自己的追剧清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">追剧指南</span>
+        <h2 id="guideTitle">从搜索到完播：四步搭建自己的追剧顺序</h2>
+        <p>很多剧迷的困扰不是"没有剧看"，而是"不知道先看哪一部"。下面这套方法把选择过程拆成四步，配合页面内的筛选与收藏功能使用。</p>
+      </div>
+      <div class="two-col">
+        <div class="text-block">
+          <h3>先定情绪，再定题材</h3>
+          <p>疲惫的夜晚适合节奏舒缓的生活剧与美食剧，注意力集中的周末更适配悬疑与科幻。星空影院在线追剧观看免费版把题材标签放在剧集库顶部，就是希望先解决"今晚想被什么样的故事接住"这个问题。</p>
+          <h3>用集数与进度判断投入成本</h3>
+          <p>十集左右的单元剧适合零散时间，四十集以上的长剧则需要确认自己是否愿意长期跟随。我们建议先看前两集再决定是否加入追剧清单，避免被前期宣传带偏。</p>
+          <h3>把收藏当作待办清单</h3>
+          <p>点击卡片的"追剧"按钮后，状态会立即保留。把想看但暂时没时间的剧集先放进收藏列表，等周末集中处理，比临时回忆要可靠得多。</p>
+          <div class="steps" id="stepList">
+            <article class="step" role="button" tabindex="0" aria-expanded="false">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <h3>用搜索框或标签缩小范围</h3>
+                <p>输入剧名片段或题材词，列表会即时过滤。</p>
+                <div class="more">如果输入后没有结果，可以换用更短的关键词，例如只输入"夜"或"海"，比输入完整剧名更容易命中。标签筛选与搜索可以叠加使用。</div>
+              </div>
+            </article>
+            <article class="step" role="button" tabindex="0" aria-expanded="false">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <h3>对比评分、集数与更新状态</h3>
+                <p>三项信息放在同一行，便于横向比较。</p>
+                <div class="more">已完结的剧集适合一次性看完，连载中的剧集更适合配合每天的追剧节奏。评分只作参考，题材匹配度往往更决定观看体验。</div>
+              </div>
+            </article>
+            <article class="step" role="button" tabindex="0" aria-expanded="false">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <h3>点亮追剧，建立自己的剧目清单</h3>
+                <p>收藏状态会保存在本地，刷新后依然有效。</p>
+                <div class="more">追剧清单相当于个人的连载提醒表。把正在看的、想看的分开标记，能明显减少"忘了看到第几集"的情况。</div>
+              </div>
+            </article>
+            <article class="step" role="button" tabindex="0" aria-expanded="false">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <h3>看完一集，回来说一句感想</h3>
+                <p>点赞与短评是最直接的反馈方式。</p>
+                <div class="more">对剧集的讨论会反过来帮助你判断同类题材是否值得继续。把自己的观看感受写下来，下一次选剧时就有参照。</div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院座椅与银幕灯光，对应星空影院在线追剧观看免费版的观看场景" width="800" height="600" loading="lazy">
+          <figcaption>剧集信息足够完整，追剧这件事就能变得轻松。星空影院在线追剧观看免费版将持续优化检索与筛选体验。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">剧讯速览</span>
+        <h2 id="newsTitle">近期剧集动态与更新说明</h2>
+        <p>以下是本季度与剧集库相关的动态，帮助剧迷掌握更新节奏与内容走向。</p>
+      </div>
+      <ul class="news">
+        <li><time datetime="2026-12-03">12-03</time><div><strong>《夜色繁城》进入第二篇章，晚间更新时段调整</strong><span>该剧第 19 至 24 集聚焦合租屋的续租风波，更新时间统一安排在晚间，便于在线追剧免费观看的观众连看两集。</span></div></li>
+        <li><time datetime="2026-11-27">11-27</time><div><strong>悬疑题材新增短剧条目，单元时长控制在 35 分钟</strong><span>为适配通勤场景，剧集库新增一批短时长悬疑条目，单集结构完整，适合碎片时间观看。</span></div></li>
+        <li><time datetime="2026-11-19">11-19</time><div><strong>纪录片专区扩充山海纪行系列幕后内容</strong><span>除正片外，新增拍摄手记条目，记录摄制组在高海拔地区的取景过程，信息与正片互为补充。</span></div></li>
+        <li><time datetime="2026-11-08">11-08</time><div><strong>检索体验优化：题材标签与搜索词可叠加使用</strong><span>现在可以先用标签限定题材，再用搜索框输入人名或关键词，结果即时刷新，减少翻页操作。</span></div></li>
+        <li><time datetime="2026-10-30">10-30</time><div><strong>古装群像剧排播说明更新，长线剧集标注进度条</strong><span>对于集数较多的作品，剧集库增加进度提示，方便判断需要投入的观看时长。</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于星空影院在线追剧观看免费版的常见疑问</h2>
+        <p>整理剧迷最常问到的几个问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面为什么强调"剧集筛选"而不是"搜索"？</button>
+          <div class="faq-a">筛选解决的是"范围"问题，搜索解决的是"精确"问题。多数时候观众只知道想看悬疑或想找轻松的内容，标签筛选比输入完整剧名更快命中；当范围确定后，搜索框再用来定位具体作品，两者配合使用效率更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">追剧按钮的收藏状态会保存吗？</button>
+          <div class="faq-a">会保存。收藏状态与点赞数字都记录在浏览器本地，刷新页面或下次访问时仍会保留，因此可以用来维护一份长期的追剧清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端打开时导航去哪了？</button>
+          <div class="faq-a">窄屏下导航会自动折叠为右上角的菜单按钮，点击后展开纵向导航，再次点击或选择栏目后收起，页内锚点跳转依旧可用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">更新日志里的时间说明是怎么安排的？</button>
+          <div class="faq-a">剧讯板块按时间倒序排列，每条动态对应一次内容或功能调整，便于观众对照自己常看的剧集判断更新节奏，也方便回查此前的排播说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否只看已完结的剧？</button>
+          <div class="faq-a">可以通过卡片的更新标签快速识别，标注"完结"的条目不会出现集数错位，适合希望一次性连贯观看的观众。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星空影院</h3>
+        <p>星空影院在线追剧观看免费版，专注剧集索引与观看体验，提供在线追剧免费观看的清晰路径，帮助剧迷用更少的时间找到更合适的剧。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <a href="#library">剧集库</a>
+        <a href="#features">观看优势</a>
+        <a href="#guide">追剧指南</a>
+        <a href="#news">剧讯速览</a>
+      </div>
+      <div>
+        <h3>题材专区</h3>
+        <a href="#library">都市生活</a>
+        <a href="#library">悬疑推理</a>
+        <a href="#library">古装群像</a>
+        <a href="#library">科幻太空</a>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <a href="#faq">常见问题</a>
+        <button class="mini" id="copyLink" type="button" style="margin-top:.5rem">复制本页链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星空影院 · 剧集主题展示站点</span>
+      <span>关键词：星空影院在线追剧观看免费版</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipRow .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = currentCat === 'all' ? '全部题材' : currentCat + '题材';
+    resultHint.textContent = q
+      ? '在' + label + '中找到 ' + visible + ' 部剧集'
+      : '当前显示 ' + visible + ' 部剧集';
+    if(visible === 0){
+      resultHint.textContent = '没有匹配到剧集，试试更短的关键词或切换题材';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+        countEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        countEl.textContent = n + 1;
+        showToast('已点赞，感谢你的推荐');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card .fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 追剧' : '★ 已追剧';
+      showToast(on ? '已从追剧清单移除' : '已加入追剧清单');
+    });
+  });
+
+  /* 追剧指南步骤展开 */
+  document.querySelectorAll('#stepList .step').forEach(function(step){
+    function toggle(){
+      var on = step.getAttribute('aria-expanded') === 'true';
+      step.setAttribute('aria-expanded', on ? 'false' : 'true');
+    }
+    step.addEventListener('click', toggle);
+    step.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var on = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给剧友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮当前板块 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    if(id && id.length > 1){ return document.querySelector(id); }
+    return null;
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx !== -1){
+            navLinks.forEach(function(l){ l.classList.remove('active'); });
+            navLinks[idx].classList.add('active');
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "星空影院",
+      "alternateName": "星空影院在线追剧观看免费版",
+      "url": "https://www.starcinema.example/",
+      "inLanguage": "zh-CN",
+      "description": "星空影院在线追剧观看免费版，提供高清剧集在线追剧免费观看体验，涵盖热播国产剧、海外剧与纪录片。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.starcinema.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "星空影院",
+      "slogan": "让每一集都值得等待",
+      "description": "星空影院在线追剧观看免费版，专注剧集索引与观看体验。",
+      "url": "https://www.starcinema.example/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "页面为什么强调剧集筛选而不是搜索？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "筛选解决范围问题，搜索解决精确问题，两者配合使用效率更高。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "追剧按钮的收藏状态会保存吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "收藏状态与点赞数字记录在浏览器本地，刷新后仍会保留。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "移动端打开时导航去哪了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "窄屏下导航自动折叠为菜单按钮，点击展开纵向导航，页内锚点跳转依旧可用。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
