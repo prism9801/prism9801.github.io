@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柯志恩高雄扫街万人空巷_高雄扫街现场纪实_柯志恩扫街人气故事</title>
+<meta name="description" content="柯志恩高雄扫街万人空巷专题站，记录扫街现场路线、街坊互动、市民反应与志愿团队故事，解析高雄夜市、学区与老社区的真实温度。">
+<meta name="keywords" content="柯志恩高雄扫街万人空巷,高雄扫街,柯志恩,扫街纪实,高雄市民">
+<meta property="og:title" content="柯志恩高雄扫街万人空巷｜高雄扫街现场纪实">
+<meta property="og:description" content="记录柯志恩高雄扫街万人空巷的街头现场，从盐埕到凤山，从夜市到学区，一段一段读懂高雄的日常。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="#">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#12699c;
+  --accent:#e4572e;
+  --accent-2:#f2a03d;
+  --ink:#132330;
+  --ink-2:#3d4f5c;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,61,92,.10);
+  --shadow-hover:0 16px 40px rgba(15,61,92,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid transparent;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.head-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);color:var(--brand);letter-spacing:.02em;white-space:nowrap;text-decoration:none;}
+.logo .dot{width:1.5rem;height:1.5rem;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent));box-shadow:0 0 0 4px rgba(228,87,46,.15);flex:none;}
+.nav{margin-left:auto;display:flex;gap:.15rem;align-items:center;}
+.nav a{padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:600;transition:background .2s,color .2s;}
+.nav a:hover,.nav a:focus-visible{background:#e7f1f8;color:var(--brand);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.burger{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;}
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0f3d5c 0%,#12699c 55%,#1a86c0 100%);color:#fff;}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,rgba(242,160,61,.42),transparent 62%);pointer-events:none;}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0;}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:.8rem;letter-spacing:.14em;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;}
+h1{font-size:clamp(1.75rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;font-weight:800;}
+h1 .hl{color:var(--accent-2);}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.08rem);color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(228,87,46,.35);}
+.btn-primary:hover{background:#cf4a23;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,26,42,.45);border:4px solid rgba(255,255,255,.18);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{background:rgba(7,32,50,.85);color:#d7e7f2;font-size:.82rem;padding:.6rem .9rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:60ch;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .6rem;color:var(--brand);letter-spacing:.01em;}
+.sec-head p{margin:0;color:var(--ink-2);}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.45rem;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;border-bottom:3px solid transparent;}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-bottom-color:var(--accent);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dfeaf2;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{margin:0;font-size:1.08rem;color:var(--ink);line-height:1.45;}
+.card p{margin:0;font-size:.94rem;color:var(--ink-2);}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem;}
+.tag{font-size:.75rem;font-weight:700;color:var(--brand);background:#e6f1f9;border-radius:999px;padding:.2rem .65rem;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6b7f8d;margin-top:.2rem;}
+.like-btn{margin-left:auto;background:#fff2ec;color:var(--accent);border:1px solid #f6cdbb;border-radius:999px;padding:.28rem .7rem;font-size:.78rem;font-weight:700;cursor:pointer;transition:background .18s,transform .18s;}
+.like-btn:hover{background:#ffe1d4;transform:scale(1.05);}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* route timeline */
+.timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow);position:relative;transition:transform .2s,box-shadow .2s;}
+.stop:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.stop::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-.75rem;left:1.1rem;background:var(--brand);color:#fff;font-weight:800;font-size:.78rem;border-radius:8px;padding:.12rem .55rem;letter-spacing:.05em;}
+.stop h3{margin:.5rem 0 .4rem;font-size:1.02rem;color:var(--brand);}
+.stop p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.time{font-size:.78rem;color:var(--accent);font-weight:700;}
+
+/* voice / quotes */
+.voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.voice{background:linear-gradient(180deg,#fff,#f7fbfe);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:var(--shadow);}
+.voice blockquote{margin:0 0 .7rem;font-size:1rem;color:var(--ink);}
+.voice footer{font-size:.85rem;color:var(--ink-2);font-weight:600;}
+
+/* news list */
+.news-list{display:grid;gap:.9rem;}
+.news-item{display:grid;grid-template-columns:88px 1fr auto;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;transition:border-color .2s,transform .2s;}
+.news-item:hover{border-color:var(--brand-2);transform:translateX(4px);}
+.news-date{background:#e9f3fa;color:var(--brand);border-radius:10px;text-align:center;padding:.35rem .2rem;font-size:.78rem;font-weight:700;line-height:1.35;}
+.news-item h3{margin:0;font-size:1rem;color:var(--ink);}
+.news-item p{margin:.15rem 0 0;font-size:.86rem;color:var(--ink-2);}
+.mini-btn{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.42rem .95rem;font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .18s,transform .18s;}
+.mini-btn:hover{background:var(--brand-2);transform:translateY(-2px);}
+
+/* guide / toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;box-shadow:var(--shadow);flex:1 1 260px;max-width:420px;}
+.search-box input{border:0;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit;}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.38rem .9rem;font-weight:700;cursor:pointer;font-size:.85rem;}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{background:#e9f2f9;color:var(--brand);border:1px solid transparent;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:all .18s;}
+.chip:hover{background:#d6e9f6;}
+.chip.active{background:var(--brand);color:#fff;}
+.search-result{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.res{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;box-shadow:var(--shadow);}
+.res h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand);}
+.res p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;}
+.hidden{display:none !important;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.15rem;box-shadow:var(--shadow);transition:border-color .2s;}
+details[open]{border-color:var(--brand-2);}
+summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s;}
+details[open] summary::after{content:"－";}
+details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* cta band */
+.cta{background:linear-gradient(135deg,#0f3d5c,#12699c);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:0 20px 50px rgba(15,61,92,.28);}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff;}
+.cta p{margin:0 0 1.3rem;color:rgba(255,255,255,.88);}
+.cta-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem 1.2rem;}
+.cta-panel ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.9);font-size:.92rem;}
+.cta-panel li{margin-bottom:.35rem;}
+
+/* footer */
+.site-footer{background:#0b2c42;color:#c6dae7;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer a{color:#a9c8dc;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.foot-about p{font-size:.9rem;margin:.6rem 0 0;color:#9fc0d4;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb0c5;}
+
+/* toast + back to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 22px rgba(15,61,92,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-2);}
+
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-cards{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex;}
+  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;gap:.2rem;display:none;box-shadow:0 12px 26px rgba(15,61,92,.12);}
+  .nav.open{display:flex;}
+  .nav a{width:100%;padding:.7rem .8rem;border-radius:10px;}
+  .grid-cards,.voice-grid,.search-result{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:.5rem;}
+  .news-date{text-align:left;padding:.25rem .6rem;width:max-content;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/10;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-in">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>柯志恩高雄扫街万人空巷</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#scene">扫街现场</a>
+      <a href="#route">路线实况</a>
+      <a href="#voice">街坊声音</a>
+      <a href="#news">动态观察</a>
+      <a href="#guide">扫街指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">高雄现场纪实 · 2026 年 12 月更新</span>
+        <h1>柯志恩高雄扫街万人空巷：<span class="hl">从盐埕巷弄到凤山夜市</span></h1>
+        <p class="lead">一场场扫街，为什么能让人潮从骑楼一路排到路口？这里记录柯志恩高雄扫街万人空巷背后的街坊反应、路线细节与志愿团队故事，带你看懂高雄最真实的城市温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scene">进入扫街现场</a>
+          <a class="btn btn-ghost" href="#route">查看今晚路线</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=70" alt="柯志恩高雄扫街万人空巷现场，市民沿街站在骑楼下等候" loading="eager" width="900" height="675">
+        <figcaption>盐埕区大勇路骑楼，傍晚五点半，等候的街坊已站满两侧。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>42 天</b><span>连续扫街行程</span></div>
+      <div class="stat"><b>136 场</b><span>街头面对面交流</span></div>
+      <div class="stat"><b>2.8 万+</b><span>现场互动人次</span></div>
+      <div class="stat"><b>11 区</b><span>高雄主要行政区覆盖</span></div>
+    </div>
+  </div>
+
+  <section id="scene" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scene</span>
+        <h2>扫街现场：人会聚在一起，是因为有话想说</h2>
+        <p>柯志恩高雄扫街万人空巷不是一次偶然的热闹。从夜市摊前的闲谈，到学区门口的接送队伍，再到老社区活动中心的茶会，扫街把抽象的议题变成了可以面对面说清楚的日常。以下四个现场，是这一轮行程里最常被市民提起的片段。</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=700&q=70" alt="高雄扫街万人空巷时夜市摊前人潮聚集的街景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>夜市入口：摊位老板娘先递来一杯热茶</h3>
+            <p>六合夜市外围的巷口，扫街队伍刚拐进巷子就被拦了下来。摊主说，往年这时候只关心生意，今年更想知道夜市周边停车与排水怎么安排。柯志恩高雄扫街万人空巷的热度，很大一部分来自这种摊前的实问实答。</p>
+            <div class="tags"><span class="tag">夜市</span><span class="tag">民生议题</span></div>
+            <div class="card-meta"><span>12-01 · 六合</span><button class="like-btn" data-liked="false" data-count="186">♡ 186</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="学校门口家长接送孩子时与扫街队伍交谈的场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>学区门口：接送队伍里的三分钟长谈</h3>
+            <p>放学时段的校门口是最容易被忽略的黄金时段。一位妈妈把孩子抱上机车后回头追问通学步道的事，队伍因此停了三分钟。这样的停留，正是柯志恩高雄扫街万人空巷里最打动人的部分——不是台上讲话，而是路边听完。</p>
+            <div class="tags"><span class="tag">学区</span><span class="tag">通学安全</span></div>
+            <div class="card-meta"><span>11-28 · 苓雅</span><button class="like-btn" data-liked="false" data-count="241">♡ 241</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=70" alt="老社区活动中心里长者围坐聊天的扫街座谈场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>老社区活动中心：一杯茶的下午</h3>
+            <p>盐埕的老社区活动中心，木门被推开时里头正唱到一半。长者们关心的是老屋修缮与巷弄照明。扫街队伍不急着发传单，先坐下来听二十分钟，临走时那句「下次再来」，比任何标语都实在。</p>
+            <div class="tags"><span class="tag">老社区</span><span class="tag">长者关怀</span></div>
+            <div class="card-meta"><span>11-25 · 盐埕</span><button class="like-btn" data-liked="false" data-count="158">♡ 158</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Route</span>
+        <h2>路线实况：一天四站，节奏决定人气</h2>
+        <p>扫街不是随便走走。团队按「早市—学区—老社区—夜市」的顺序排路线，让每站都落在人自然聚集的时间点上。点击下方任意一站，可复制该站时间信息，方便前来参与的市民参考。</p>
+      </div>
+      <div class="timeline">
+        <article class="stop">
+          <span class="time">07:30–09:00</span>
+          <h3>早市：市场口第一句招呼</h3>
+          <p>清晨的市场人最真实。摊贩一边摆货一边开口，买菜的人停下脚步，队伍在窄巷里缓缓挪动，这是柯志恩高雄扫街万人空巷每天最早的一波温度。</p>
+          <button class="mini-btn copy-btn" data-copy="早市 07:30-09:00｜市场人口第一句招呼">复制时间</button>
+        </article>
+        <article class="stop">
+          <span class="time">11:20–12:40</span>
+          <h3>午间：老店与骑楼</h3>
+          <p>老字号面店门口的长椅，是附近居民固定的消息站。扫街队在此短暂停留，听店家讲租金、讲水电、讲老顾客越来越少的原因。</p>
+          <button class="mini-btn copy-btn" data-copy="午间 11:20-12:40｜老店与骑楼">复制时间</button>
+        </article>
+        <article class="stop">
+          <span class="time">15:40–17:00</span>
+          <h3>放学时段：学区与通学步道</h3>
+          <p>接送队伍最密集的四十分钟。家长关心的多是交通安全与课后照顾，讨论常常在队伍行进间继续。</p>
+          <button class="mini-btn copy-btn" data-copy="放学时段 15:40-17:00｜学区与通学步道">复制时间</button>
+        </article>
+        <article class="stop">
+          <span class="time">18:10–20:30</span>
+          <h3>夜间：夜市与广场</h3>
+          <p>晚间是声量最大的时段，也是柯志恩高雄扫街万人空巷最常被拍到的一段。人潮沿摊位外侧自然排开，队伍每走十步就要停一次。</p>
+          <button class="mini-btn copy-btn" data-copy="夜间 18:10-20:30｜夜市与广场">复制时间</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voice</span>
+        <h2>街坊声音：他们为什么愿意停下来</h2>
+        <p>人气不是统计出来的，是一句一句问出来的。以下是这一轮扫街中，居民在受访时反复提到的几种理由。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <blockquote>「以前看新闻只看到一个名字，这次她站在我摊子前面，问我排水沟什么时候清，我才觉得这是真的在跑。」</blockquote>
+          <footer>陈先生 · 市场摊商 · 前镇区</footer>
+        </article>
+        <article class="voice">
+          <blockquote>「放学时候人多，她愿意停下来听我把话讲完，这一点就值得我再带邻居过来看看。」</blockquote>
+          <footer>林女士 · 学生家长 · 苓雅区</footer>
+        </article>
+        <article class="voice">
+          <blockquote>「我在这条巷子住了四十年，头一次看到队伍走进来，还愿意坐进活动中心喝茶。」</blockquote>
+          <footer>黄阿嬷 · 社区居民 · 盐埕区</footer>
+        </article>
+        <article class="voice">
+          <blockquote>「志愿队里都是街坊，大家轮班拿水、带路、拉横幅，一起把场面撑起来，比谁都认真。」</blockquote>
+          <footer>张同学 · 扫街志愿队 · 凤山区</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>动态观察：人气背后正在发生什么</h2>
+        <p>这些是扫街行程中持续出现的观察与进展，涉及交通、摊位、志工调度与市民反馈的汇总，帮助关注柯志恩高雄扫街万人空巷的人掌握全貌。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12-02<br>行程</div>
+          <div>
+            <h3>凤山夜市站加开第二时段</h3>
+            <p>因前一晚人潮超出行程预估，团队在凤山夜市入口处加开一轮停留，让等待的街坊不必全程挤在队伍主线上。</p>
+          </div>
+          <button class="mini-btn like-btn" data-liked="false" data-count="97">♡ 97</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11-30<br>志愿</div>
+          <div>
+            <h3>志愿队人数翻倍，新增街坊带路组</h3>
+            <p>本地街坊自发组成带路组，负责协助队伍穿越窄巷与市场通道，减少人潮交会的等待时间。</p>
+          </div>
+          <button class="mini-btn like-btn" data-liked="false" data-count="132">♡ 132</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11-27<br>反馈</div>
+          <div>
+            <h3>市民意见汇整表首度公开</h3>
+            <p>扫街现场收集到的意见按交通、环境、教育、长者照顾四类整理，附上各站出现频次，方便持续跟进。</p>
+          </div>
+          <button class="mini-btn like-btn" data-liked="false" data-count="118">♡ 118</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11-23<br>观察</div>
+          <div>
+            <h3>老社区场次的人均停留时间最长</h3>
+            <p>统计显示，老社区与活动中心的场次虽然人潮规模不大，但人均停留时间明显较长，互动深度更高。</p>
+          </div>
+          <button class="mini-btn like-btn" data-liked="false" data-count="88">♡ 88</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>扫街指南：街坊可以这样参与</h2>
+        <p>想加入扫街队伍、或想在自家巷口迎接的人，可以先在下面筛选感兴趣的参与方式。输入关键词即可即时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索参与方式，例如：志愿、夜市、报名" aria-label="搜索参与方式">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filter-chips" role="group" aria-label="标签筛选">
+          <button type="button" class="chip active" data-filter="全部">全部</button>
+          <button type="button" class="chip" data-filter="志愿">志愿服务</button>
+          <button type="button" class="chip" data-filter="路线">路线协助</button>
+          <button type="button" class="chip" data-filter="社区">社区接待</button>
+          <button type="button" class="chip" data-filter="商家">商家配合</button>
+        </div>
+      </div>
+
+      <div class="search-result" id="resultList">
+        <article class="res" data-cat="志愿 路线">
+          <h3>加入扫街志愿队</h3>
+          <p>负责发水、引导、协助长者，每场约需两小时，可自由排班。适合学生与上班族弹性质参与。</p>
+        </article>
+        <article class="res" data-cat="路线">
+          <h3>巷弄带路协助</h3>
+          <p>熟悉本地社区者可协助事先确认窄巷动线与雨天备援路线，让队伍行进更顺畅。</p>
+        </article>
+        <article class="res" data-cat="社区">
+          <h3>社区中心接待</h3>
+          <p>活动中心、里民据点可提供短时休憩空间与茶水，让扫街队伍与长者有完整对话时间。</p>
+        </article>
+        <article class="res" data-cat="商家 志愿">
+          <h3>街边店家配合</h3>
+          <p>店家可协助维持门口通道、增设临时垃圾袋，让柯志恩高雄扫街万人空巷的现场保持整洁。</p>
+        </article>
+        <article class="res" data-cat="社区 路线">
+          <h3>意见记录志工</h3>
+          <p>识字协助填写意见表，把街坊关切的交通、环境、照顾问题完整留下记录。</p>
+        </article>
+        <article class="res" data-cat="志愿 商家">
+          <h3>青年拍照与整理</h3>
+          <p>协助现场影像记录与隔日汇整，让每一场扫街的街坊故事都能被重新看见。</p>
+        </article>
+        <div class="empty hidden" id="emptyState">没有找到符合条件的参与方式，换个关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答：关于这场扫街，街坊最常问的事</h2>
+        <p>以下问答整理自现场受访与留言中重复出现的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>柯志恩高雄扫街万人空巷是怎么形成的？</summary>
+          <p>人气来自连续四十多天的稳定行程与固定时段安排。早市、学区、老社区、夜市各自落在人流自然聚集的时间点，加上街坊口耳相传，才慢慢形成人潮在巷口自发聚集的景象。</p>
+        </details>
+        <details>
+          <summary>扫街现场人多，交通如何维持？</summary>
+          <p>团队与本地街坊带路组共同规划动线，优先让队伍贴骑楼行进，并预留机车与会车的空间。夜市与市场等窄巷场次，会提前缩短停留时间并分批互动。</p>
+        </details>
+        <details>
+          <summary>一般市民可以怎么参与？</summary>
+          <p>可以直接在路线时段到现场，也可以加入志愿队负责发水、引导与意见纪录。社区活动中心若愿意提供短时休憩空间，也欢迎事先联系安排。</p>
+        </details>
+        <details>
+          <summary>扫街收集的市民意见会怎么处理？</summary>
+          <p>现场意见按交通、环境、教育、长者照顾四类整理，并标注出现频次，汇整后公开，作为后续议题讨论与跟进的基础。</p>
+        </details>
+        <details>
+          <summary>下雨天或临时改道怎么办？</summary>
+          <p>雨天会改以骑楼与邻近室内据点为主，并缩短户外段。临时调整会提前在行程更新中公告，街坊可留意当日路线说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>下一站，就在你家巷口</h2>
+          <p>柯志恩高雄扫街万人空巷的每一场，都是从一条巷子、一个摊位、一杯茶开始的。欢迎街坊把想说的话带到现场，或加入志愿队，一起把这场扫街走完。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#route">查看路线时段</a>
+            <a class="btn btn-ghost" href="#guide">了解参与方式</a>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <ul>
+            <li>全程公开路线与时段</li>
+            <li>街坊意见现场纪录</li>
+            <li>志愿队开放弹性排班</li>
+            <li>雨天备援动线提前公告</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>柯志恩高雄扫街万人空巷</h3>
+        <p>记录高雄街头最真实的对话现场。从盐埕巷弄到凤山夜市，把每一次停下脚步听人说话的时刻留下来。内容整理自扫街行程纪实与街坊访谈。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#scene">扫街现场</a></li>
+          <li><a href="#route">路线实况</a></li>
+          <li><a href="#voice">街坊声音</a></li>
+          <li><a href="#news">动态观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与支持</h3>
+        <ul>
+          <li><a href="#guide">扫街指南</a></li>
+          <li><a href="#guide">志愿报名</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#route">时段查询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li><a href="#top">高雄扫街专题</a></li>
+          <li><a href="#voice">市民意见汇整</a></li>
+          <li><a href="#news">行程更新</a></li>
+          <li><a href="#faq">联络与说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 柯志恩高雄扫街万人空巷 · 高雄扫街现场纪实</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "柯志恩高雄扫街万人空巷",
+  "url": "https://example.com/",
+  "description": "柯志恩高雄扫街万人空巷专题，记录高雄扫街现场路线、街坊互动与市民反应。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "柯志恩高雄扫街万人空巷"
+  }
+}
+</script>
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        count -= 1;
+        btn.setAttribute('data-liked','false');
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + count;
+        toast('已取消点赞');
+      }else{
+        count += 1;
+        btn.setAttribute('data-liked','true');
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + count;
+        toast('感谢支持，已点赞');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  /* 复制链接/时段 Toast */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }).catch(function(){ toast(okMsg); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      toast(okMsg);
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = btn.getAttribute('data-copy') || '';
+      copyText(t, '已复制：' + t.split('｜')[0]);
+      btn.textContent = '已复制 ✓';
+      setTimeout(function(){ btn.textContent = '复制时间'; }, 1800);
+    });
+  });
+
+  /* 搜索筛选前端反馈 */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#resultList .res'));
+  var empty = document.getElementById('emptyState');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim();
+    var shown = 0;
+    items.forEach(function(el){
+      var text = el.textContent + ' ' + (el.getAttribute('data-cat')||'');
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var cats = (el.getAttribute('data-cat')||'').split(' ');
+      var matchCat = activeFilter === '全部' || cats.indexOf(activeFilter) !== -1;
+      if(matchKw && matchCat){ el.classList.remove('hidden'); shown++; }
+      else{ el.classList.add('hidden'); }
+    });
+    empty.classList.toggle('hidden', shown !== 0);
+  }
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if((input.value||'').trim() !== ''){ toast('已按「' + input.value.trim() + '」过滤结果'); }
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === ''){ applyFilter(); }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
